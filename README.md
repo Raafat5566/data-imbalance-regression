@@ -50,6 +50,10 @@ Why it helps:
 - Prevents unstable representations in sparse regions
 - Improves continuity and robustness across the target space
 
+LDS + FDS pipeline illustration:
+
+![LDS and FDS model flow](docs/images/lds-fds-flow.png)
+
 ### 3. HCA (Hierarchical Coarse-to-Fine Adjustment)
 
 What it does:
@@ -63,6 +67,29 @@ How it works:
 Why it helps:
 - Improves optimization under imbalance
 - Balances global structure and local precision
+
+HCA architecture illustration:
+
+![HCA coarse-to-fine flow](docs/images/hca-flow.png)
+
+### 3.5 Transformer Baseline
+
+What it does:
+- Uses sequence self-attention to aggregate temporal information across timesteps
+
+How it works:
+- Projects each timestep into an embedding space
+- Adds positional information to preserve order
+- Passes sequence through stacked transformer encoder layers
+- Uses a final regression head to predict the continuous target
+
+Why it helps:
+- Captures long-range temporal dependencies
+- Provides a strong sequence modeling baseline for comparison
+
+Transformer model flow illustration:
+
+![Transformer model flow](docs/images/transformer-flow.png)
 
 ### 4. UVOTE (Uncertainty Voting Ensemble)
 
