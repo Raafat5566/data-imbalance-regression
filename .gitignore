@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+
+# Build artifacts
+build/
+dist/
+
+# Notebook and cache
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Data and artifacts (never commit confidential or generated files)
+data/
+artifacts/
+checkpoints/
+models/
+predictions/
+*.pth
+*.pt
+*.onnx
+*.sqlite3
+*.db
+*.csv
+
+# Editor
+.vscode/
